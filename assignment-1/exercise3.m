@@ -3,7 +3,7 @@
 
 % A
 
-load ('Data\DataEx3.mat');
+load(fullfile(fileparts(mfilename('fullpath')), 'Data', 'DataEx3.mat'));
 
 x = [ones(length(xj), 1), xj', xj'.^2, exp(xj')];
 y = yj';

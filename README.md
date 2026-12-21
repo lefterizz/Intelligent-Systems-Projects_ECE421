@@ -2,7 +2,7 @@
 
 ## Overview
 
-MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026. This repository documents the coding exercises rather than the written math questions.
+MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026.
 
 ## Coding Exercises
 
@@ -19,4 +19,4 @@ Run each script in MATLAB from its assignment folder. Assignment 1 exercise 2 ne
 
 ## Repository Structure
 
-`assignment-1/` contains three MATLAB files; `assignment-2/` contains the clustering exercise. Reports, course datasets, and submission archives are excluded.
+[Assignment 1](assignment-1/) contains three MATLAB files; [Assignment 2](assignment-2/) contains the clustering exercise. Reports, course datasets, and submission archives are excluded.

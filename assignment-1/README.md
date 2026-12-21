@@ -6,10 +6,10 @@ Three implementations covering solver setup, quadratic optimization, and iterati
 
 | File | What it does | Requirements |
 | --- | --- | --- |
-| [exercise2.m](exercise2.m) | Builds a model, solves it through Gurobi, and reads the solver result. | Gurobi MATLAB interface. |
-| [exercise3.m](exercise3.m) | Loads course data and solves quadratic programs with `quadprog`. | Optimization Toolbox and `Data/DataEx3.mat`. |
+| [exercise2.m](exercise2.m) | Builds a model, solves it through Gurobi, and reads the solver result. | Installed and licensed Gurobi with the MATLAB interface on the MATLAB path. |
+| [exercise3.m](exercise3.m) | Loads course data and solves quadratic programs with `quadprog`. | Optimization Toolbox. The original [DataEx3.mat](Data/DataEx3.mat) is included. |
 | [exercise5.m](exercise5.m) | Compares fixed-step gradient descent, backtracking line search, and Newton iterations; plots convergence. | MATLAB; no external data. |
 
 ## Run
 
-Set the MATLAB working folder to this directory. Run each file independently or call `exercise5` for the convergence comparison. Use the original course data for Exercise 3 and adjust its Windows-style path on other platforms.
+Open this folder in MATLAB. Run `exercise2` or `exercise3` as separate scripts, or call `exercise5` for the convergence comparison.

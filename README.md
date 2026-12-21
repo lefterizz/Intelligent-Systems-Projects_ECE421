@@ -2,7 +2,7 @@
 
 ## Overview
 
-MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026. This repository documents the implemented coding exercises rather than the written math questions.
+MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026.
 
 ## Coding Exercises
 

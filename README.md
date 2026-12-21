@@ -2,22 +2,21 @@
 
 ## Overview
 
-Fall 2026 coursework at the University of Cyprus. The project work uses MATLAB for optimization and unsupervised learning.
+MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026. This repository documents the implemented coding exercises rather than the written math questions.
 
-## Project Scope
+## Coding Exercises
 
-- **Assignment 1:** Mathematical optimization, including a Gurobi model and a comparison of gradient descent and Newton’s method.
-- **Assignment 2:** K-means clustering, including a comparison of clustering in the original and transformed feature spaces.
+| Assignment | Exercise | Implementation |
+| --- | --- | --- |
+| 1 | 2 | Builds an optimization model, calls Gurobi from MATLAB, and reports the solver result. |
+| 1 | 3 | Uses `quadprog` to solve quadratic optimization problems using course-provided data. |
+| 1 | 5 | Compares fixed-step gradient descent, backtracking line search, and Newton iterations; plots convergence. |
+| 2 | 2 | Compares MATLAB `kmeans` with a custom implementation, uses an elbow plot to select cluster count, and tests a feature transformation on concentric data. |
+
+## Run Requirements
+
+Use MATLAB and run each script from its exercise folder. Assignment 1 exercise 2 needs the Gurobi MATLAB interface; exercise 3 needs Optimization Toolbox and `Data/DataEx3.mat`. Assignment 2 exercise 2 needs Statistics and Machine Learning Toolbox and the two course datasets `kmeans_data.mat` and `kmeans_data_hard.mat`. Assignment 1 exercise 5 defines the `exercise5` function and does not load external data.
 
 ## Repository Structure
 
-The repository is for project source only, organized by assignment. Reports, submission archives, and course-provided data are not included.
-
-## Running the Code
-
-The scripts require MATLAB. Some exercises also require the Gurobi MATLAB interface or the original course data, depending on the script.
-
-## Academic Context
-
-- Course: ECE421 (HMY421) – Intelligent Systems
-- Semester: Fall 2026
+Source upload is pending. Exercises will be grouped by assignment so scripts with the same name stay separate. Reports, course datasets, and submission archives are excluded.

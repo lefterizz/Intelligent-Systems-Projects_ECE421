@@ -15,8 +15,8 @@ MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026
 
 ## Run Requirements
 
-Run each script in MATLAB from its assignment folder. Assignment 1 exercise 2 needs the Gurobi MATLAB interface. Exercise 3 needs Optimization Toolbox and `Data/DataEx3.mat`; its input path uses Windows-style separators. Exercise 5 defines the `exercise5` function and does not load external data. Assignment 2 exercise 2 needs Statistics and Machine Learning Toolbox and the two course datasets `kmeans_data.mat` and `kmeans_data_hard.mat` in its working folder.
+Set the MATLAB working folder to the relevant assignment. Assignment 1 exercise 2 needs the Gurobi MATLAB interface. Exercise 3 needs Optimization Toolbox and the included [DataEx3.mat](assignment-1/Data/DataEx3.mat); the script uses a Windows-style data path. Exercise 5 defines the `exercise5` function and does not load external data. Assignment 2 exercise 2 needs Statistics and Machine Learning Toolbox and the included [kmeans_data.mat](assignment-2/kmeans_data.mat) and [kmeans_data_hard.mat](assignment-2/kmeans_data_hard.mat).
 
 ## Repository Structure
 
-[Assignment 1](assignment-1/) contains three MATLAB files; [Assignment 2](assignment-2/) contains the clustering exercise. Reports, course datasets, and submission archives are excluded.
+[Assignment 1](assignment-1/) contains three MATLAB files; [Assignment 2](assignment-2/) contains the clustering exercise. Reports and submission archives are excluded.

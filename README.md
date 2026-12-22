@@ -1,22 +1,58 @@
-# ECE421 – Intelligent Systems
+# ECE 421 – Intelligent Systems
 
-## Overview
+This repository contains the MATLAB programming assignments completed for **ECE 421 – Intelligent Systems** at the University of Cyprus in Fall 2026.
 
-MATLAB coursework for Intelligent Systems at the University of Cyprus, Fall 2026.
+The first assignment covers mathematical optimization, from finding the cheapest diet that meets a set of nutritional requirements to comparing how quickly different methods converge. The second explores why k-means struggles with concentric rings and how a change of coordinates can separate them.
 
-## Coding Exercises
+---
 
-| Exercise | Implementation |
-| --- | --- |
-| [Assignment 1, Exercise 2](assignment-1/exercise2.m) | Builds a model in MATLAB, solves it with Gurobi, and reports the result. |
-| [Assignment 1, Exercise 3](assignment-1/exercise3.m) | Uses `quadprog` for quadratic optimization with course data. |
-| [Assignment 1, Exercise 5](assignment-1/exercise5.m) | Compares fixed-step gradient descent, backtracking line search, and Newton iterations; plots convergence. |
-| [Assignment 2, Exercise 2](assignment-2/exercise2.m) | Compares MATLAB `kmeans` with a custom implementation, uses an elbow plot to select cluster count, and tests a feature transformation on concentric data. |
+## Course Overview
 
-## Run Requirements
+The course covers mathematical optimization, supervised and unsupervised learning, reinforcement learning and biologically inspired optimization. The four exercises included here focus on optimization and unsupervised learning.
 
-Set the MATLAB working folder to the relevant assignment. Assignment 1 exercise 2 needs the installed and licensed Gurobi MATLAB interface. Exercise 3 needs Optimization Toolbox and the included [DataEx3.mat](assignment-1/Data/DataEx3.mat). Exercise 5 defines the `exercise5` function and does not load external data. Assignment 2 exercise 2 needs Statistics and Machine Learning Toolbox and the included [kmeans_data.mat](assignment-2/kmeans_data.mat) and [kmeans_data_hard.mat](assignment-2/kmeans_data_hard.mat).
+---
+
+## Topics Covered
+
+- Linear programming with continuous decision variables
+- Least-squares regression and piecewise quadratic fitting
+- Gradient descent, backtracking line search and Newton’s method
+- K-means clustering, feature selection and sensitivity to initialization
+
+---
+
+## Assignments
+
+| Assignment | Exercise | Problem | MATLAB requirements |
+| --- | --- | --- | --- |
+| [01 – Optimization](Assignment_1/) | [2](Assignment_1/exercise2.m) | Minimize the cost of a daily diet | Gurobi MATLAB interface and license |
+| [01 – Optimization](Assignment_1/) | [3](Assignment_1/exercise3.m) | Fit curves to clean and noisy measurements | Optimization Toolbox |
+| [01 – Optimization](Assignment_1/) | [5](Assignment_1/exercise5.m) | Compare convergence for different methods and step sizes | Base MATLAB |
+| [02 – K-Means Clustering](Assignment_2/) | [2](Assignment_2/exercise2.m) | Recover clusters in two datasets, including concentric rings | Statistics and Machine Learning Toolbox |
+
+---
 
 ## Repository Structure
 
-[Assignment 1](assignment-1/) contains three MATLAB files; [Assignment 2](assignment-2/) contains the clustering exercise. Reports and submission archives are excluded.
+Each assignment folder contains the MATLAB source, any required datasets and a README explaining the problem, implementation and results. The exercise numbers follow the original handouts.
+
+---
+
+## Running the Exercises
+
+Start MATLAB in the repository root. To run the convergence comparison and then the clustering experiment, enter the following commands in the Command Window.
+
+```matlab
+cd Assignment_1
+exercise5
+cd ../Assignment_2
+exercise2
+```
+
+Both assignments have a script named `exercise2.m`. The current folder determines which one runs. See [Assignment 01](Assignment_1/README.md) and [Assignment 02](Assignment_2/README.md) for individual commands and expected output.
+
+---
+
+## Notes
+
+These exercises were completed as part of Team 1. This repository serves as an academic archive for educational use. It excludes course handouts, team reports and submission archives.
